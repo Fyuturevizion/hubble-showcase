@@ -1,6 +1,6 @@
 # Hubble
 
-WLTH's one application for growth and content.
+A growth and content application.
 
 The source is private. This repo is the public description. Sign-in is restricted to the team.
 
